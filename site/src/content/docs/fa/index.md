@@ -5,7 +5,13 @@ template: splash
 hero:
   title: "مشكات الانوار"
   tagline: "23 فصل · 240 صفحهٔ چاپی · 631 پاورقی"
-
+  actions:
+    - text: دانلود EPUB
+      link: https://github.com/OpenShiaLib/mishkat-al-anwar/releases/latest/download/mishkat-al-anwar-fa.epub
+      icon: download
+    - text: دانلود PDF
+      link: https://github.com/OpenShiaLib/mishkat-al-anwar/releases/latest/download/mishkat-al-anwar-fa.pdf
+      icon: download
 ---
 
 این متن صرفاً به‌عنوان مرجعِ پژوهشی و بدون داوری دربارهٔ محتوای آن منتشر شده است. انتشار آن به معنای تأیید، توصیه یا دعوت به باور یا عمل نیست.
